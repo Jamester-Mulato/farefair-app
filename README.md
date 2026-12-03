@@ -157,3 +157,10 @@ flutter build apk --release --dart-define=ACCESS_TOKEN=pk.your-public-token
 - **App (this repo):** `https://github.com/Jamester-Mulato/farefair-app`
 - **API, database, admin console and defense pack:** `https://github.com/Jamester-Mulato/farefair-backend`
 - **Rubric evidence:** `https://github.com/Jamester-Mulato/farefair-backend/tree/main/docs/defense`
+
+The Mapbox **Maps SDK** also needs its private Maven downloads token. Put it in your global Gradle file, never in the repository:
+
+```properties
+# ~/.gradle/gradle.properties
+MAPBOX_DOWNLOADS_TOKEN=sk.your-downloads-token
+```
