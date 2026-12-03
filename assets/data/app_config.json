@@ -1,0 +1,11 @@
+{
+    "schemaVersion":  2,
+    "activeCityId":  "cabadbaran",
+    "province":  "Agusan del Norte",
+    "cities":  [
+                   {
+                       "id":  "cabadbaran",
+                       "asset":  "assets/data/cities/cabadbaran.json"
+                   }
+               ]
+}

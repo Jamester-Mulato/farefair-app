@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Conceptual Framework — FareFair</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #F7F9FC; }
+  body { -webkit-font-smoothing: antialiased; }
+  .canvas {
+    position: relative;
+    width: 2600px;
+    height: 2000px;
+    overflow: hidden;
+    background: #F7F9FC;
+    font-family: "Segoe UI", Inter, Arial, Helvetica, sans-serif;
+    color: #14213D;
+  }
+  .topbar {
+    position: absolute; left: 0; top: 0; width: 100%; height: 8px;
+    background: linear-gradient(90deg, #1F4E79 0%, #0F766E 52%, #B45309 100%);
+  }
+  .eyebrow {
+    position: absolute; left: 70px; top: 48px;
+    font-size: 22px; font-weight: 700; letter-spacing: 4.2px; color: #0F766E;
+  }
+  .title {
+    position: absolute; left: 70px; top: 86px;
+    font-size: 56px; line-height: 58px; font-weight: 700; letter-spacing: -0.6px;
+  }
+  .subtitle {
+    position: absolute; left: 70px; top: 158px;
+    font-size: 28px; line-height: 34px; color: #5B6779;
+  }
+
+  .col-head {
+    position: absolute; top: 225px; width: 720px; height: 76px;
+    border-radius: 12px; border: 1.3px solid;
+    padding: 10px 26px;
+  }
+  .col-title {
+    font-size: 30px; line-height: 32px; font-weight: 700; letter-spacing: 2.6px;
+  }
+  .col-sub {
+    margin-top: 2px;
+    font-size: 20px; line-height: 24px; color: #5B6779;
+  }
+
+  .card {
+    position: absolute;
+    width: 720px; height: 240px;
+    background: #FFFFFF;
+    border: 1.3px solid #E1E8F1;
+    border-radius: 14px;
+    box-shadow: 0 3px 8px rgba(20, 33, 61, 0.08);
+    padding: 18px 26px 16px 28px;
+  }
+  .accent {
+    position: absolute; left: 0; top: 18px; bottom: 18px;
+    width: 6px; border-radius: 3px;
+  }
+  .c-num {
+    font-size: 16px; line-height: 18px; font-weight: 700; letter-spacing: 1.6px;
+  }
+  .c-title {
+    margin-top: 2px;
+    font-size: 36px; line-height: 40px; font-weight: 700; letter-spacing: -0.3px;
+  }
+  .c-body {
+    margin-top: 6px;
+    font-size: 34px; line-height: 34px; color: #2B3A55;
+  }
+
+  .feedback-label {
+    position: absolute; left: 1300px; top: 1676px; width: 870px;
+    text-align: center;
+    font-size: 18px; font-weight: 700; letter-spacing: 2.8px; color: #7C8798;
+  }
+  .feedback-text {
+    position: absolute; left: 1300px; top: 1704px; width: 870px;
+    text-align: center;
+    font-size: 26px; line-height: 30px; color: #5B6779;
+  }
+  .scope {
+    position: absolute; left: 70px; top: 1824px; width: 2460px;
+    text-align: center;
+    font-size: 24px; line-height: 28px; color: #7C8798;
+  }
+  .rule-strip {
+    position: absolute; left: 70px; top: 1858px;
+    width: 2460px; height: 72px;
+    background: #14213D; border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 32px; font-weight: 600; color: #FFFFFF; letter-spacing: 0.2px;
+  }
+  .dot { color: #E9B872; padding: 0 22px; }
+  .overlay {
+    position: absolute; left: 0; top: 0; width: 2600px; height: 2000px;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="topbar"></div>
+
+  <div class="eyebrow">CONCEPTUAL FRAMEWORK</div>
+  <div class="title">Input–Process–Output Model of FareFair</div>
+  <div class="subtitle">Published fare references and trip evidence enter a fixed, rule-based process; the system returns an auditable receipt and an AI-assisted explanation.</div>
+
+  <!-- column headers -->
+  <div class="col-head" style="left:70px; background:#EAF2F9; border-color:#B9D2E6;">
+    <div class="col-title" style="color:#1F4E79;">INPUT</div>
+    <div class="col-sub">What the system takes in</div>
+  </div>
+  <div class="col-head" style="left:940px; background:#E7F4F1; border-color:#B7DED8;">
+    <div class="col-title" style="color:#0F766E;">PROCESS</div>
+    <div class="col-sub">The fixed, deterministic order</div>
+  </div>
+  <div class="col-head" style="left:1810px; background:#FBF1E4; border-color:#E9CDA9;">
+    <div class="col-title" style="color:#B45309;">OUTPUT</div>
+    <div class="col-sub">What the passenger receives</div>
+  </div>
+
+  <!-- INPUT column -->
+  <div class="card" style="left:70px; top:330px;">
+    <div class="accent" style="background:#1F4E79;"></div>
+    <div class="c-num" style="color:#1F4E79;">01</div>
+    <div class="c-title">Operative instrument</div>
+    <div class="c-body">Cabadbaran ordinance and posted<br>fare matrix (Ordinance No. 2020-012;<br>17 July 2026 posting) and the status<br>of other instruments.</div>
+  </div>
+  <div class="card" style="left:70px; top:590px;">
+    <div class="accent" style="background:#1F4E79;"></div>
+    <div class="c-num" style="color:#1F4E79;">02</div>
+    <div class="c-title">Printed place identities</div>
+    <div class="c-body">55 printed labels mapped to 31<br>barangays; the 12 Poblacion<br>barangays collapse into one origin.<br>Place identity, not distance, prices.</div>
+  </div>
+  <div class="card" style="left:70px; top:850px;">
+    <div class="accent" style="background:#1F4E79;"></div>
+    <div class="c-num" style="color:#1F4E79;">03</div>
+    <div class="c-title">Recorded trip</div>
+    <div class="c-body">GPS trail, distance, duration,<br>time, and resolved pickup and<br>drop-off points. Sparse trails<br>are flagged by the gate.</div>
+  </div>
+  <div class="card" style="left:70px; top:1110px;">
+    <div class="accent" style="background:#1F4E79;"></div>
+    <div class="c-num" style="color:#1F4E79;">04</div>
+    <div class="c-title">Passenger details</div>
+    <div class="c-body">Passenger count, statutory discount,<br>pakyaw or direct-hire flag, and<br>the amount the passenger reports.</div>
+  </div>
+  <div class="card" style="left:70px; top:1370px;">
+    <div class="accent" style="background:#1F4E79;"></div>
+    <div class="c-num" style="color:#1F4E79;">05</div>
+    <div class="c-title">Route &amp; boundary references</div>
+    <div class="c-body">City and barangay polygons, the<br>road network, and the shortest<br>driving route — diagnostic only.</div>
+  </div>
+
+  <!-- PROCESS column -->
+  <div class="card" style="left:940px; top:330px;">
+    <div class="accent" style="background:#0F766E;"></div>
+    <div class="c-num" style="color:#0F766E;">01</div>
+    <div class="c-title">Resolve the trip ends</div>
+    <div class="c-body">Map pickup and drop-off to the<br>printed place identities; fall back<br>to barangay precision where<br>the label is not survey-grade.</div>
+  </div>
+  <div class="card" style="left:940px; top:590px;">
+    <div class="accent" style="background:#0F766E;"></div>
+    <div class="c-num" style="color:#0F766E;">02</div>
+    <div class="c-title">Select the governing row</div>
+    <div class="c-body">Return a printed row, a published<br>sum, no amount, or a contract.<br>Never interpolate a fare for a<br>pair the table does not print.</div>
+  </div>
+  <div class="card" style="left:940px; top:850px;">
+    <div class="accent" style="background:#0F766E;"></div>
+    <div class="c-num" style="color:#0F766E;">03</div>
+    <div class="c-title">Record and gate the trip</div>
+    <div class="c-body">Store the trail, distance, duration,<br>and time. Apply the evidence gate<br>before any fare judgment is shown.</div>
+  </div>
+  <div class="card" style="left:940px; top:1110px;">
+    <div class="accent" style="background:#0F766E;"></div>
+    <div class="c-num" style="color:#0F766E;">04</div>
+    <div class="c-title">Rebuild and compare</div>
+    <div class="c-body">Rebuild the expected amount from<br>the stored rows and discount;<br>compare it with the payment;<br>compute status and severity.</div>
+  </div>
+  <div class="card" style="left:940px; top:1370px;">
+    <div class="accent" style="background:#0F766E;"></div>
+    <div class="c-num" style="color:#0F766E;">05</div>
+    <div class="c-title">Explain under a guard</div>
+    <div class="c-body">Only after the verdict may a<br>language model render the result.<br>A numeric guard and fallback<br>reject invented or changed output.</div>
+  </div>
+
+  <!-- OUTPUT column -->
+  <div class="card" style="left:1810px; top:330px;">
+    <div class="accent" style="background:#B45309;"></div>
+    <div class="c-num" style="color:#B45309;">01</div>
+    <div class="c-title">Receipt with printed basis</div>
+    <div class="c-body">Amount, passenger count, discount,<br>instrument, and the row numbers<br>behind the expected fare.</div>
+  </div>
+  <div class="card" style="left:1810px; top:590px;">
+    <div class="accent" style="background:#B45309;"></div>
+    <div class="c-num" style="color:#B45309;">02</div>
+    <div class="c-title">One of five statuses</div>
+    <div class="c-body">Compliant, overcharged,<br>undercharged, not covered, or<br>contract — a reading, not intent.</div>
+  </div>
+  <div class="card" style="left:1810px; top:850px;">
+    <div class="accent" style="background:#B45309;"></div>
+    <div class="c-num" style="color:#B45309;">03</div>
+    <div class="c-title">Severity &amp; explanations</div>
+    <div class="c-body">Minor, moderate, or serious for an<br>overcharge, with rule-derived<br>causes and what to check.</div>
+  </div>
+  <div class="card" style="left:1810px; top:1110px;">
+    <div class="accent" style="background:#B45309;"></div>
+    <div class="c-num" style="color:#B45309;">04</div>
+    <div class="c-title">Separated trip reading</div>
+    <div class="c-body">Fare, route, time, and pickup place<br>reported separately. Route deviation<br>is context, never proof.</div>
+  </div>
+  <div class="card" style="left:1810px; top:1370px;">
+    <div class="accent" style="background:#B45309;"></div>
+    <div class="c-num" style="color:#B45309;">05</div>
+    <div class="c-title">Awareness &amp; audit trail</div>
+    <div class="c-body">An informed passenger, plus a<br>record of corrections and instrument<br>updates that can reproduce a receipt.<br>Not an enforcement tool.</div>
+  </div>
+
+  <div class="feedback-label">FEEDBACK LOOP</div>
+  <div class="feedback-text">The audit trail records corrections and instrument updates,<br>so a later run can reproduce or revise a receipt.</div>
+
+  <div class="scope">Scope: tricycle trips within Cabadbaran City, Agusan del Norte. Results are readings of the published table, not legal findings.</div>
+
+  <div class="rule-strip">
+    <span>Instrument = ground truth</span><span class="dot">·</span>
+    <span>Computation = deterministic</span><span class="dot">·</span>
+    <span>Model = renderer, not oracle</span>
+  </div>
+
+  <svg class="overlay" width="2600" height="2000" viewBox="0 0 2600 2000">
+    <!-- inter-column arrows, in the gaps between cards -->
+    <g stroke="#9AA8BB" stroke-width="3.4" stroke-linecap="round">
+      <line x1="808" y1="580" x2="914" y2="580"/>
+      <line x1="1678" y1="580" x2="1784" y2="580"/>
+      <line x1="808" y1="840" x2="914" y2="840"/>
+      <line x1="1678" y1="840" x2="1784" y2="840"/>
+      <line x1="808" y1="1100" x2="914" y2="1100"/>
+      <line x1="1678" y1="1100" x2="1784" y2="1100"/>
+    </g>
+    <g fill="#9AA8BB">
+      <path d="M 914 569 L 926 580 L 914 591 Z"/>
+      <path d="M 1784 569 L 1796 580 L 1784 591 Z"/>
+      <path d="M 914 829 L 926 840 L 914 851 Z"/>
+      <path d="M 1784 829 L 1796 840 L 1784 851 Z"/>
+      <path d="M 914 1089 L 926 1100 L 914 1111 Z"/>
+      <path d="M 1784 1089 L 1796 1100 L 1784 1111 Z"/>
+    </g>
+
+    <!-- feedback loop -->
+    <path d="M 2170 1614 L 2170 1775 Q 2170 1795 2148 1795 L 1322 1795 Q 1300 1795 1300 1775 L 1300 1636"
+          fill="none" stroke="#9AA8BB" stroke-width="2.6" stroke-dasharray="8 7" stroke-linecap="round"/>
+    <path d="M 1289.5 1647 L 1300 1636 L 1310.5 1647 Z" fill="#9AA8BB"/>
+  </svg>
+</div>
+</body>
+</html>

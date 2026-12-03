@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Theoretical Framework — FareFair</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #F7F9FC; }
+  body { -webkit-font-smoothing: antialiased; }
+  .canvas {
+    position: relative;
+    width: 2400px;
+    height: 1340px;
+    overflow: hidden;
+    background: #F7F9FC;
+    font-family: "Segoe UI", Inter, Arial, Helvetica, sans-serif;
+    color: #14213D;
+  }
+  .topbar {
+    position: absolute; left: 0; top: 0; width: 100%; height: 8px;
+    background: linear-gradient(90deg, #1F4E79 0%, #0F766E 52%, #B45309 100%);
+  }
+  .eyebrow {
+    position: absolute; left: 80px; top: 50px;
+    font-size: 22px; font-weight: 700; letter-spacing: 4.2px; color: #0F766E;
+  }
+  .title {
+    position: absolute; left: 80px; top: 86px;
+    font-size: 56px; line-height: 58px; font-weight: 700; letter-spacing: -0.6px;
+  }
+  .subtitle {
+    position: absolute; left: 80px; top: 160px;
+    font-size: 28px; line-height: 34px; color: #5B6779;
+  }
+
+  .card {
+    position: absolute;
+    background: #FFFFFF;
+    border: 1.3px solid #DCE4EE;
+    border-radius: 16px;
+    box-shadow: 0 3px 8px rgba(20, 33, 61, 0.08);
+  }
+  .theory {
+    width: 720px; height: 450px;
+    padding: 28px 30px 20px 86px;
+  }
+  .accent {
+    position: absolute; left: 0; top: 20px; bottom: 20px;
+    width: 7px; border-radius: 4px;
+  }
+  .num {
+    position: absolute; left: 36px; top: 26px;
+    width: 44px; height: 44px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px; font-weight: 700;
+    border: 1.5px solid currentColor;
+  }
+  .theory-title {
+    font-size: 34px; line-height: 40px; font-weight: 700; letter-spacing: -0.3px;
+  }
+  .cite {
+    margin-top: 6px;
+    font-size: 21px; line-height: 26px; font-style: italic; color: #7C8798;
+  }
+  .divider {
+    height: 1px; background: #DCE4EE; margin: 13px 0 12px;
+  }
+  .subhead {
+    font-size: 16px; line-height: 20px; font-weight: 700; letter-spacing: 2.4px;
+    margin: 0 0 6px;
+  }
+  .body {
+    margin: 0;
+    font-size: 32px; line-height: 36px; color: #2B3A55;
+  }
+  .gap { height: 14px; }
+
+  .section-label {
+    position: absolute; left: 80px; top: 744px;
+    font-size: 18px; font-weight: 700; letter-spacing: 3.2px; color: #7C8798;
+  }
+  .section-title {
+    position: absolute; left: 80px; top: 772px;
+    font-size: 30px; line-height: 34px; font-weight: 700;
+  }
+
+  .stage {
+    position: absolute; top: 826px;
+    width: 520px; height: 200px;
+    background: #FFFFFF;
+    border: 1.3px solid #DCE4EE;
+    border-top-width: 5px;
+    border-radius: 14px;
+    box-shadow: 0 3px 8px rgba(20, 33, 61, 0.07);
+    padding: 24px 28px;
+  }
+  .stage-tag {
+    font-size: 16px; line-height: 20px; font-weight: 700; letter-spacing: 2.2px;
+  }
+  .stage-title {
+    margin-top: 8px;
+    font-size: 31px; line-height: 36px; font-weight: 700; letter-spacing: -0.3px;
+  }
+  .stage-body {
+    margin-top: 8px;
+    font-size: 31px; line-height: 34px; color: #2B3A55;
+  }
+
+  .prop-band {
+    position: absolute; left: 80px; top: 1086px;
+    width: 2240px; height: 150px;
+    background: #14213D; border-radius: 18px;
+    padding: 20px 36px;
+  }
+  .prop-label {
+    font-size: 18px; line-height: 22px; font-weight: 700; letter-spacing: 2.8px; color: #9FD8D2;
+  }
+  .prop-text {
+    margin-top: 10px;
+    font-size: 32px; line-height: 38px; font-weight: 700; color: #FFFFFF;
+  }
+  .note {
+    position: absolute; left: 80px; top: 1272px;
+    font-size: 22px; line-height: 28px; color: #7C8798;
+  }
+  .overlay {
+    position: absolute; left: 0; top: 0; width: 2400px; height: 1340px;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="topbar"></div>
+
+  <div class="eyebrow">THEORETICAL FRAMEWORK</div>
+  <div class="title">Theories Informing Fare Transparency</div>
+  <div class="subtitle">A broader view of why fare information is uneven, how transparency interventions work,<br>and why the passenger remains the decision-maker.</div>
+
+  <!-- Theory 1 -->
+  <div class="card theory" style="left:80px; top:240px;">
+    <div class="accent" style="background:#1F4E79;"></div>
+    <div class="num" style="color:#1F4E79; background:#EAF2F9;">01</div>
+    <div class="theory-title">Information Asymmetry Theory</div>
+    <div class="cite">Akerlof (1970); Balafoutas et al. (2013)</div>
+    <div class="divider"></div>
+    <div class="subhead" style="color:#1F4E79;">CORE CONSTRUCTS</div>
+    <div class="body">Drivers know the tariff;<br>passengers often cannot verify it.<br>The gap enables detours and<br>manipulated bills.</div>
+    <div class="gap"></div>
+    <div class="subhead" style="color:#1F4E79;">PROPOSITION</div>
+    <div class="body">Accessible, checkable fares reduce<br>the advantage behind overcharging.</div>
+  </div>
+
+  <!-- Theory 2 -->
+  <div class="card theory" style="left:840px; top:240px;">
+    <div class="accent" style="background:#0F766E;"></div>
+    <div class="num" style="color:#0F766E; background:#E7F4F1;">02</div>
+    <div class="theory-title">Design Science Research</div>
+    <div class="cite">Hevner et al. (2004)</div>
+    <div class="divider"></div>
+    <div class="subhead" style="color:#0F766E;">CORE CONSTRUCTS</div>
+    <div class="body">Knowledge is produced by building<br>an artifact and evaluating it against<br>a defined problem. Artifact and<br>evaluation are joint products.</div>
+    <div class="gap"></div>
+    <div class="subhead" style="color:#0F766E;">PROPOSITION</div>
+    <div class="body">Transparency tools are research<br>artifacts, judged by evaluation.</div>
+  </div>
+
+  <!-- Theory 3 -->
+  <div class="card theory" style="left:1600px; top:240px;">
+    <div class="accent" style="background:#B45309;"></div>
+    <div class="num" style="color:#B45309; background:#FBF1E4;">03</div>
+    <div class="theory-title">Human-in-the-Loop Decision Support</div>
+    <div class="cite">Parasuraman et al. (2000)</div>
+    <div class="divider"></div>
+    <div class="subhead" style="color:#B45309;">CORE CONSTRUCTS</div>
+    <div class="body">Automation can analyze and advise,<br>the human interprets and decides.<br>Support should inform judgment,<br>not replace it.</div>
+    <div class="gap"></div>
+    <div class="subhead" style="color:#B45309;">PROPOSITION</div>
+    <div class="body">Fare transparency works when the<br>passenger understands and decides.</div>
+  </div>
+
+  <div class="section-label">SYNTHESIS</div>
+  <div class="section-title">From uneven knowledge to an informed decision</div>
+
+  <!-- Stage 1 -->
+  <div class="stage" style="left:80px; border-top-color:#1F4E79;">
+    <div class="stage-tag" style="color:#1F4E79;">INFORMATION ASYMMETRY</div>
+    <div class="stage-title">Uneven fare knowledge</div>
+    <div class="stage-body">Driver knows the tariff;<br>passenger cannot check it.</div>
+  </div>
+
+  <!-- Stage 2 -->
+  <div class="stage" style="left:650px; border-top-color:#0F766E;">
+    <div class="stage-tag" style="color:#0F766E;">DESIGN SCIENCE ARTIFACT</div>
+    <div class="stage-title">Transparency intervention</div>
+    <div class="stage-body">Published fare + evidence<br>+ plain explanation.</div>
+  </div>
+
+  <!-- Stage 3 -->
+  <div class="stage" style="left:1220px; border-top-color:#B45309;">
+    <div class="stage-tag" style="color:#B45309;">HUMAN-IN-THE-LOOP</div>
+    <div class="stage-title">Human interpretation</div>
+    <div class="stage-body">Passenger checks and<br>judges the result.</div>
+  </div>
+
+  <!-- Stage 4 -->
+  <div class="stage" style="left:1790px; border-top-color:#14213D;">
+    <div class="stage-tag" style="color:#14213D;">OUTCOME</div>
+    <div class="stage-title">Informed fare decision</div>
+    <div class="stage-body">Awareness and fairer<br>fare transactions.</div>
+  </div>
+
+  <div class="prop-band">
+    <div class="prop-label">BROADER PROPOSITION</div>
+    <div class="prop-text">Fare transparency reduces overcharging risk when the passenger can reconstruct<br>and understand the published fare — and remains the one who decides.</div>
+  </div>
+
+  <div class="note">The conceptual framework translates this broader model into FareFair’s specific inputs, process, and outputs.</div>
+
+  <svg class="overlay" width="2400" height="1340" viewBox="0 0 2400 1340">
+    <g stroke="#9AA8BB" stroke-width="3.4" stroke-linecap="round">
+      <line x1="608" y1="926" x2="632" y2="926"/>
+      <line x1="1178" y1="926" x2="1202" y2="926"/>
+      <line x1="1748" y1="926" x2="1772" y2="926"/>
+    </g>
+    <g fill="#9AA8BB">
+      <path d="M 632 915 L 644 926 L 632 937 Z"/>
+      <path d="M 1202 915 L 1214 926 L 1202 937 Z"/>
+      <path d="M 1772 915 L 1784 926 L 1772 937 Z"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>
