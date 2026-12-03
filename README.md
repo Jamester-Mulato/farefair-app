@@ -151,3 +151,9 @@ The repository does not contain the Mapbox token. Pass it at build/run time:
 flutter run --dart-define=ACCESS_TOKEN=pk.your-public-token
 flutter build apk --release --dart-define=ACCESS_TOKEN=pk.your-public-token
 ```
+
+## Project repositories and defense pack
+
+- **App (this repo):** `https://github.com/Jamester-Mulato/farefair-app`
+- **API, database, admin console and defense pack:** `https://github.com/Jamester-Mulato/farefair-backend`
+- **Rubric evidence:** `https://github.com/Jamester-Mulato/farefair-backend/tree/main/docs/defense`
