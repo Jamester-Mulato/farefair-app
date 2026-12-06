@@ -44,6 +44,15 @@ class _TolerantGoldenComparator extends LocalFileComparator {
 }
 
 void main() {
+  if (!Platform.isWindows) {
+    test(
+      'admin golden tests are Windows-only',
+      () {},
+      skip: 'Goldens are generated on Windows; font rasterization differs on Linux.',
+    );
+    return;
+  }
+
   TestWidgetsFlutterBinding.ensureInitialized();
   goldenFileComparator = _TolerantGoldenComparator(
     Uri.file('test/admin/admin_golden_test.dart'),
