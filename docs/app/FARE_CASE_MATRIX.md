@@ -1,7 +1,7 @@
 # FareFair — Fare Case Matrix
 
 **Companion:** the engine rules, authority model, permitted path space and
-phase plan live in `docs/FARE_ORCHESTRATION_v2.md`. This file is the case
+phase plan live in `docs/app/FARE_ORCHESTRATION_v2.md`. This file is the case
 list; that file is the contract.
 
 **Purpose.** Enumerate every endpoint topology the fare engine can encounter

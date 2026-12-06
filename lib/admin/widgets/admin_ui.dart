@@ -735,7 +735,7 @@ class AdminToolbar extends StatelessWidget {
               if (search != null && filters.isNotEmpty) const SizedBox(width: 10),
               ...filters.expand((filter) => <Widget>[filter, const SizedBox(width: 10)]),
               const Spacer(),
-              if (trailing != null) trailing!,
+              ?trailing,
             ],
           );
         },

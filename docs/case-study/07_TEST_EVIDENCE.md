@@ -110,7 +110,7 @@ Expected output (from `backend/docs/SECURITY.md`):
 
 ## 5. Database performance evidence
 
-From `docs/defense/EXPLAIN_PLANS.txt`:
+From `docs/case-study/EXPLAIN_PLANS.txt`:
 
 ```text
 Limit  (cost=0.15..8.17 rows=1 width=568) (actual time=0.124..0.430 rows=50.00 loops=1)

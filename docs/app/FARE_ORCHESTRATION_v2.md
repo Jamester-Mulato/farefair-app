@@ -4,7 +4,7 @@
 covered by a single hub–spoke printed row, and how such trips are measured,
 classified, and (only when justified) priced. It merges the audit scaffolding
 of the previous ChatGPT brief with the case taxonomy in
-`docs/FARE_CASE_MATRIX.md` and the corrections agreed on 28 November 2026.
+`docs/app/FARE_CASE_MATRIX.md` and the corrections agreed on 28 November 2026.
 
 **This supersedes the pricing model in the earlier brief.** The earlier
 document's phase gating, evidence labels, legal-status caution, and C46–C60
@@ -157,7 +157,7 @@ Rule order is normative. Reordering changes outcomes.
 
 ## 6. Case coverage
 
-`docs/FARE_CASE_MATRIX.md` holds C1–C45 with examples. This brief adds the
+`docs/app/FARE_CASE_MATRIX.md` holds C1–C45 with examples. This brief adds the
 testing prompts C46–C60 from the earlier document, after removing duplicates:
 
 | New | Scenario | Our equivalent |
@@ -256,7 +256,7 @@ the backend; report changed files, commands, results, divergences, limits.
 ## 10. Phase 1 prompt (paste with the ZIP)
 
 > You are auditing the FareFair repository in the attached ZIP. Read
-> `docs/FARE_ORCHESTRATION_v2.md` and `docs/FARE_CASE_MATRIX.md` first.
+> `docs/app/FARE_ORCHESTRATION_v2.md` and `docs/app/FARE_CASE_MATRIX.md` first.
 > Perform **Phase 1 only**: a read-only, evidence-based audit against those two
 > documents. Do not edit any file, data, or configuration. For every case
 > C1–C60 report whether the code implements it as described, with exact file
