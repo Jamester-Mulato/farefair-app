@@ -1,6 +1,7 @@
 # Test case matrix — functional, API, integration, browser, acceptance, security
 
-Use this as the formal test evidence for IT 110 criterion 7 and IT 120 criterion 1/2. Each row has a reproducible action and an observed result.
+Formal test evidence for the app and API. Each row has a reproducible action
+and an observed result.
 
 Legend: ✅ pass · 🟡 verified manually but not automated · ⬜ not run in this environment
 

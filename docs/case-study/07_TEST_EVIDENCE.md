@@ -205,7 +205,8 @@ d8c420f Ordinance scans: keep the first title and read page images at 150 dpi
 32ecc73 AI document reader: vision-first scans, classification, and background processing
 ```
 
-**Gap:** the rubric asks feature branches/PRs and every member's commits. The current repo is `main` only. Add real branches/PRs for the remaining defense work; do not rewrite history. See §7 of the IT120 pack.
+**History note:** the early build landed directly on `main`. Later changes use
+feature branches and pull requests; history is not rewritten.
 
 ---
 
