@@ -623,7 +623,7 @@ class _MapCanvasWidgetState extends State<MapCanvasWidget>
       _diag('attach gen=$generation anchor=$anchor');
 
       // ── Cities and municipalities ─────────────────────────────────────
-      await live.style.addSource(
+      await live.addSource(
         GeoJsonSource(id: _lguSourceId, data: overlays.lguGeoJson),
       );
       // White casing under the border line keeps the municipal edges legible
@@ -679,7 +679,7 @@ class _MapCanvasWidgetState extends State<MapCanvasWidget>
       );
 
       // ── Cabadbaran barangays ──────────────────────────────────────────
-      await live.style.addSource(
+      await live.addSource(
         GeoJsonSource(id: _barangaySourceId, data: overlays.barangayGeoJson),
       );
       await _addBoundaryLayer(
@@ -778,14 +778,14 @@ class _MapCanvasWidgetState extends State<MapCanvasWidget>
   Future<void> _removeBoundaryLayers(MapboxMap map) async {
     for (final String layerId in _boundaryLayerIds) {
       try {
-        await map.style.removeStyleLayer(layerId);
+        await map.removeStyleLayer(layerId);
       } catch (_) {
         // Not present in this style — nothing to clean up.
       }
     }
     for (final String sourceId in <String>[_lguSourceId, _barangaySourceId]) {
       try {
-        await map.style.removeStyleSource(sourceId);
+        await map.removeStyleSource(sourceId);
       } catch (_) {
         // Not present in this style — nothing to clean up.
       }
@@ -823,13 +823,13 @@ class _MapCanvasWidgetState extends State<MapCanvasWidget>
   ) async {
     if (anchor != null) {
       try {
-        await map.style.addLayer(layer, LayerPosition(below: anchor));
+        await map.addLayer(layer, LayerPosition(below: anchor));
         return;
       } catch (_) {
         // Anchor vanished with a style rebuild — append instead.
       }
     }
-    await map.style.addLayer(layer);
+    await map.addLayer(layer);
   }
 
   /// The id of the first layer of the style's trailing symbol (label) block,
@@ -839,7 +839,7 @@ class _MapCanvasWidgetState extends State<MapCanvasWidget>
   /// anchor on Streets-style basemaps.
   Future<String?> _firstSymbolLayerId(MapboxMap map) async {
     try {
-      final Object? style = jsonDecode(await map.style.getStyleJSON());
+      final Object? style = jsonDecode(await map.getStyleJSON());
       if (style is Map) {
         final Object? layers = style['layers'];
         if (layers is List) return firstLabelBlockLayerId(layers);
@@ -854,7 +854,7 @@ class _MapCanvasWidgetState extends State<MapCanvasWidget>
     final String value = _boundariesVisible ? 'visible' : 'none';
     for (final String layerId in _boundaryLayerIds) {
       try {
-        await map.style.setStyleLayerProperty(layerId, 'visibility', value);
+        await map.setStyleLayerProperty(layerId, 'visibility', value);
       } catch (_) {
         // Layer not in this style yet — the next attach handles it.
       }
@@ -1315,7 +1315,7 @@ class _MapCanvasWidgetState extends State<MapCanvasWidget>
       _diag('terrain swap gen=$_styleGeneration');
       // Satellite-streets doubles as the "terrain" layer on the live map.
       unawaited(
-        map.style.setStyleURI(
+        map.setStyleURI(
           _isTerrainMode
               ? MapboxStyles.SATELLITE_STREETS
               : MapboxStyles.MAPBOX_STREETS,
