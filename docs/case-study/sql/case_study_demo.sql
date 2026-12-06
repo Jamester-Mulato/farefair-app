@@ -1,5 +1,5 @@
 -- ===========================================================================
--- FareFair IT 108 database defense script
+-- FareFair database case-study script
 -- Run against a restored copy or the local PGlite/PostgreSQL database.
 -- Every section is independent; the transaction section is deliberately
 -- balanced with ROLLBACK so it never leaves demo data behind.

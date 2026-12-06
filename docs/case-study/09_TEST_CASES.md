@@ -54,8 +54,8 @@ Legend: ✅ pass · 🟡 verified manually but not automated · ⬜ not run in t
 | TC-D-09 | Data | Upload/apply transaction | Upload DOCX → apply | rows replaced, audit, validation | ✅ | seed-governance tests |
 | TC-D-10 | Data | Compile/publish | Compile → publish | hashed artifact, one published | ✅ | seed tests |
 | TC-D-11 | Data | Rollback | Rollback v15 | new version v18, matrix restored | ✅ | rollback test + production |
-| TC-D-12 | Data | COMMIT | `BEGIN; UPDATE; COMMIT` | change committed | ✅ | `defense_demo.sql` |
-| TC-D-13 | Data | ROLLBACK | `BEGIN; UPDATE; ROLLBACK` | change undone | ✅ | `defense_demo.sql` |
+| TC-D-12 | Data | COMMIT | `BEGIN; UPDATE; COMMIT` | change committed | ✅ | `case_study_demo.sql` |
+| TC-D-13 | Data | ROLLBACK | `BEGIN; UPDATE; ROLLBACK` | change undone | ✅ | `case_study_demo.sql` |
 
 ## D. Integration / end-to-end
 

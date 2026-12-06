@@ -35,7 +35,7 @@ Key images:
 
 ## SQL and database evidence
 
-- [`sql/defense_demo.sql`](sql/defense_demo.sql) — joins, CTEs, views, functions, transactions, privileges, and `EXPLAIN`.
+- [`sql/case_study_demo.sql`](sql/case_study_demo.sql) — joins, CTEs, views, functions, transactions, privileges, and `EXPLAIN`.
 - [`sql/procedure_trigger_demo.sql`](sql/procedure_trigger_demo.sql) — procedure and trigger proof.
 - [`sql/backup_restore.ps1`](sql/backup_restore.ps1) and [`sql/backup_restore.sh`](sql/backup_restore.sh) — restore drill into a scratch database.
 - [`EXPLAIN_PLANS.txt`](EXPLAIN_PLANS.txt) — captured query plans.
